@@ -1,0 +1,185 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #1e3932;
+}
+
+.brand-green {
+    color: #00754a;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-size: 1.4rem;
+}
+
+.btn-sbux {
+    background: #00754a;
+    color: #fff;
+    border: 1px solid #00754a;
+    border-radius: 30px;
+    font-weight: 600;
+    padding: .6rem 1.8rem;
+    transition: background .2s ease, color .2s ease;
+}
+
+.btn-sbux:hover,
+.btn-sbux:focus {
+    background: #00543a;
+    border-color: #00543a;
+    color: #fff;
+}
+
+.btn-sbux-outline {
+    border: 1px solid #00754a;
+    color: #00754a;
+    border-radius: 30px;
+    font-weight: 600;
+    padding: .6rem 1.8rem;
+    background: #fff;
+    transition: background .2s ease;
+}
+
+.btn-sbux-outline:hover,
+.btn-sbux-outline:focus {
+    background: #f2f2f2;
+    color: #00754a;
+}
+
+/* Carrossel */
+#heroCarousel .carousel-item img {
+    width: 100%;
+    object-fit: cover;
+    height: 520px;
+}
+
+#heroCarousel .carousel-caption {
+    left: 8%;
+    right: auto;
+    bottom: auto;
+    top: 30%;
+    max-width: 520px;
+    text-align: left;
+    color: #5b3a5c;
+    text-shadow: none;
+}
+
+#heroCarousel .carousel-caption h1 {
+    font-size: 2.8rem;
+    line-height: 1.1;
+}
+
+#heroCarousel .carousel-caption strong {
+    font-size: 3.4rem;
+}
+
+@media (max-width: 767.98px) {
+    #heroCarousel .carousel-item img {
+        height: 340px;
+    }
+}
+
+/* Cards de promoção */
+.promo-card {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+}
+
+.promo-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+@media (max-width: 767.98px) {
+    .promo-card {
+        aspect-ratio: 1 / 1;
+    }
+}
+
+.promo-title {
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    font-weight: 800;
+    color: #00754a;
+    line-height: 1.1;
+    max-width: 70%;
+}
+
+.badge-pill {
+    background: #00754a;
+    color: #fff;
+    border-radius: 50%;
+    width: clamp(46px, 8vw, 60px);
+    height: clamp(46px, 8vw, 60px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: .7rem;
+    font-weight: 700;
+    text-align: center;
+    line-height: 1.1;
+}
+
+.stories-section {
+    background: #f4efe6;
+    margin-top: 2rem;
+}
+
+.stories-section img {
+    width: 100%;
+    height: 100%;
+    min-height: 320px;
+    max-height: 420px;
+    object-fit: cover;
+}
+
+.playfair {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Rodapé */
+footer {
+    background: #0e2d24;
+    color: #fff;
+}
+
+footer a {
+    color: #fff;
+    text-decoration: underline;
+    font-size: .9rem;
+}
+
+.social-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #0e2d24;
+    border: 1px solid #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.1rem;
+    transition: background .2s ease;
+}
+
+.social-icon:hover {
+    background: #16453a;
+}
+
+.strip-img {
+    height: 260px;
+    object-fit: cover;
+    width: 100%;
+}

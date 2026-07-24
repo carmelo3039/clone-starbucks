@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbucks com Bootstrap</title>
+
+    <!-- Fontes usadas no CSS (Poppins / Playfair Display) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap Icons (usados na navbar e no rodapé) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar navbar-expand-lg bg-white border-bottom py-3">
+            <div class="container-fluid px-4">
+                <button class="btn border-0 order-1 order-lg-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Abrir menu">
+                    <i class="bi bi-list fs-3"></i>
+                </button>
+
+                <div class="d-none d-lg-flex ms-3">
+                    <a href="#" class="nav-link fw-bold text-dark mx-2">Home</a>
+                    <a href="#" class="nav-link fw-bold text-dark mx-2">Cardápio</a>
+                    <a href="#" class="nav-link fw-bold text-dark mx-2">Pedidos</a>
+                </div>
+
+                <a href="#" class="navbar-brand mx-auto brand-green order-0 order-lg-0 text-decoration-none">
+                    STARBUCKS<sup>®</sup>
+                </a>
+
+                <button type="button" class="btn d-flex align-items-center order-2 position-relative" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas">
+                    <span class="fw-semibold text-dark me-2 d-none d-sm-inline">Minha Sacola</span>
+                    <i class="bi bi-bag fs-5 text-dark"></i>
+                    <span id="cartBadge" class="badge rounded-pill bg-danger position-absolute top-0 start-100 translate-middle d-none">
+                        0
+                    </span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Menu mobile (Offcanvas) -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title brand-green fw-bold" id="mobileMenuLabel">STARBUCKS<sup>®</sup></h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fechar"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="list-unstyled">
+                <li class="mb-3"><a href="#" class="nav-link fw-bold text-dark">Home</a></li>
+                <li class="mb-3"><a href="#" class="nav-link fw-bold text-dark">Cardápio</a></li>
+                <li class="mb-3"><a href="#" class="nav-link fw-bold text-dark">Pedidos</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Sacola (Offcanvas) -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title fw-bold" id="cartOffcanvasLabel">Minha Sacola</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fechar"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul id="cartList" class="list-group mb-3">
+                <li class="list-group-item text-muted" id="emptyCartMsg">Sua sacola está vazia.</li>
+            </ul>
+            <button class="btn btn-sbux w-100" id="clearCartBtn">Esvaziar sacola</button>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <section>
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="./assets/images/banner-1.webp" class="d-block w-100" alt="Ube + Coco">
+                    <div class="carousel-caption text-start d-none d-md-block">
+
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="./assets/images/banner-2.webp" class="d-block w-100" alt="Bebida gelada Starbucks">
+                    <div class="carousel-caption text-start d-none d-md-block">
+
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Próximo</span>
+            </button>
+        </div>
+
+        <div class="d-flex justify-content-center gap-3 py-4">
+            <button class="btn btn-sbux add-to-cart" data-item="Clique &amp; Retire">Clique & Retire</button>
+            <button class="btn btn-sbux-outline add-to-cart" data-item="Delivery">Delivery</button>
+        </div>
+    </section>
+
+    <!-- PROMOÇÕES -->
+    <section>
+        <div class="container-fluid mb-5">
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="promo-card">
+                        <img src="./assets/images/card-1.webp" alt="Mais Proteína">
+
+                        <span class="badge-pill position-absolute" style="top:60%;left:10%;">27g<br>PROTEÍNA</span>
+                        <span class="badge-pill position-absolute" style="top:70%;left:45%;">23g<br>PROTEÍNA</span>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="promo-card">
+                        <img src="./assets/images/card-2.webp" alt="Novos Sanduíches">
+                        <span class="badge-pill position-absolute" style="top:35%;right:15%;">26g<br>PROTEÍNA</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stories-section">
+                <div class="row g-0 align-items-center">
+                    <div class="col-md-6 p-5">
+                        <h2 class="playfair fw-bold mb-3">Histórias e Notícias Starbucks</h2>
+                        <p class="fs-5">Fique por dentro das novidades e conheça mais sobre nossas iniciativas</p>
+                        <button class="btn btn-sbux mt-3">Saiba mais ↗</button>
+                    </div>
+                    <div class="col-md-6 p-0">
+                        <img src="./assets/images/card-3.webp" alt="Baristas">
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-0">
+                <div class="col">
+                    <img src="./assets/images/banner-fluid.png" class="strip-img w-100" alt="Café Starbucks">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="text-center py-5 mt-3">
+        <h2 class="fw-bold mb-4">STARBUCKS<sup>®</sup></h2>
+        <div class="d-flex justify-content-center gap-3 mb-4">
+            <a href="#" class="social-icon" aria-label="Spotify"><i class="bi bi-spotify"></i></a>
+            <a href="#" class="social-icon" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-icon" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-icon" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="social-icon" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="social-icon" aria-label="X (Twitter)"><i class="bi bi-twitter-x"></i></a>
+        </div>
+        <div class="d-flex justify-content-center gap-4 flex-wrap mb-3">
+            <a href="#">Diretrizes de privacidade de dados</a>
+            <a href="#">Política de troca de produto</a>
+            <a href="#">Termos de uso</a>
+            <a href="#">Opção de privacidade</a>
+        </div>
+        <p class="small mb-0">© 2025 Starbucks Coffee Company. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Toast de feedback -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="feedbackToast" class="toast align-items-center text-bg-success border-0" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body" id="feedbackToastBody">Ação realizada!</div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Fechar"></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>
